@@ -1,0 +1,37 @@
+.footer {
+  padding: $space-lg 0;
+  background-color: $color-bg-surface;
+  border-top: 1px solid $color-border;
+  color: $color-text-muted;
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: $space-md;
+  }
+
+  &__nav {
+    display: flex;
+    gap: $space-md;
+  }
+
+  &__link {
+    color: $color-text-muted;
+    text-decoration: none;
+    transition: color $transition-fast;
+
+    &:hover {
+      color: $color-text-primary;
+    }
+
+    &:focus {
+      color: $color-accent;
+      outline: none;
+    }
+  }
+
+  &__copy {
+    font-size: 14px;
+  }
+}
